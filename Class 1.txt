@@ -1,0 +1,9 @@
+Write Google => DNS => Data Server => Display 
+HTML => Hypertext Markup Language
+CSS => Cascading Style Sheets
+
+Tags
+p => Paragraph
+<p>  => Opening Tag
+
+</p> =>  Closing Tag
