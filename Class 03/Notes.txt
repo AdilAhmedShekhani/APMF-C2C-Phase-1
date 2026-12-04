@@ -1,0 +1,32 @@
+Website ?
+DNS
+Domain 
+Hosting
+Tags => <>
+Element => <> Opening </> Closing
+VS Code Install
+Extension =>  Live Server install
+Linkedin Profile => 
+Tag All Pakistan Memon Federation IT Committe or Sir Adil Ahmed Shekhani
+Git Hub Repository => Adil Ahmed Shekhani git hub
+APMF C2C
+Boiler Plate => Shift + 1
+Paragraph => <p>
+Heading => h1 to h6
+Bold / Italic / Underline => <b> <i> <u>
+Lorem => Sample text
+List => Order or Unorderlist => ol and ul
+Anchor => <a> => href => link (Internal or External)
+target => blank => new tab open
+Commit => Code do not read by browser 
+Image => img => src => alt
+width or height
+line break => br
+Table => tr and td and th
+Col span and Table border
+forms => input => button => label 
+Input types => Password / text / email => Try it your self
+text area => select => for list option
+Radio button
+Check box
+ 
