@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+}
+
+/* h1 {
+    color: yellowgreen;
+}
+
+p {
+    color: aquamarine;
+}
+
+table {
+    color: red;
+}
+
+ul {
+    color: blue;
+}
+
+#head1 {
+    color: rgb(219, 97, 117);
+}
+
+#head2 {
+    color: yellow;
+}
+
+#name1 {
+    font-family: monospace;
+    color: blue;
+}
+
+.food {
+    color: purple;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.box {
+    margin: 50px;
+    border: 2px solid navy;
+    border-radius: 50px;
+    padding: 10px;
+    display: inline-block;
+}
+
+.box2 {
+    display: inline-block;
+    border: 2px solid red;
+    border-radius: 100px;
+} */
+
+#back1 {
+    background-color: yellowgreen;
+
+}
+
+#back2 {
+    background-color: yellow;
+}

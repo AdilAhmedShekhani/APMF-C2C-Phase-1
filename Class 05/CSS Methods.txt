@@ -1,0 +1,4 @@
+CSS Methods
+1) Inline CSS => Attributes => Style => CSS start
+2) Internal CSS => <style> => Tag use => Head 
+3) External CSS (Recomended) => External File Created
