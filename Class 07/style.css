@@ -1,0 +1,51 @@
+/* .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background: #e2e8f0;
+    padding: 12px;
+} */
+
+.box {
+    background: #f59e0b;
+    padding: 16px;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    background: #e2e8f0;
+    grid-template-columns: 1fr;
+    /* phone: 1 column */
+    gap: 16px;
+}
+
+@media (min-width: 500px) {
+    .gallery {
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .box {
+        font-size: 36px;
+        background-color: red;
+        font-size: larger;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    /* tablet */
+}
+
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .box {
+        background-color: blue;
+        font-size: smaller;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    /* laptop */
+}
